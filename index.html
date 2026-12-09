@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Тук-Тук двери</title>
+<meta name="description" content="Магазин дверей Тук-Тук: фильтр по производителю, входные с терморазрывом, зеркалом и электронным замком, межкомнатные эмаль и экошпон. Выбор размера, стороны открывания и комплектующих с расчётом цены; по замеру и монтажу — консультация.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Crect x='10' y='6' width='12' height='20' rx='1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='19' cy='17' r='1.5' fill='%23e3262b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="js/app.js" as="script"><link rel="preload" href="js/intro.js" as="script">
+<script>window.CATALOG_REQ=fetch("/api/catalog").then(function(r){return r.ok?r.json():null}).catch(function(){return null})</script>
+<script>
+(function(){var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,seen=false,ok=false;
+try{seen=sessionStorage.getItem('tt-intro')==='1'}catch(e){}
+try{ok=CSS.supports('transform-style','preserve-3d')&&CSS.supports('clip-path','polygon(0 0,1px 0,0 1px)')}catch(e){}
+var show=ok&&!rm&&!seen&&!/^#door\//.test(location.hash)&&!/[?&]nointro\b/.test(location.search);
+d.className='js'+(rm?' rm':'')+(show?' intro-on intro-first':'');})();
+</script>
+</head>
+<body>
+<a class="skiplink" href="#main">К содержимому</a>
+
+<!-- ===== Вступление: дверь ===== -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-t">
+  <div class="intro-cam" id="intro-cam" aria-hidden="true"><div class="intro-world" id="intro-world"></div></div>
+  <div class="intro-glow" id="intro-glow" aria-hidden="true"></div>
+  <div class="intro-ui">
+    <div class="intro-top">
+      <span class="logo logo-sm" aria-hidden="true"><svg viewBox="0 0 20 28"><rect x="1" y="1" width="18" height="26" rx="1.5"/><circle cx="14.5" cy="15" r="1.6"/></svg>Тук-Тук</span>
+      <button class="intro-skip" id="intro-skip" type="button">Пропустить</button>
+    </div>
+    <div class="intro-cta">
+      <p id="intro-t">Тук-тук. Входите.</p>
+      <button class="btn btn-dark intro-open" id="intro-open" type="button">Открыть дверь</button>
+      <small>или нажмите на ручку</small>
+    </div>
+  </div>
+  <div class="intro-veil" id="intro-veil" aria-hidden="true"></div>
+</div>
+
+<div class="site" id="site">
+<header class="bar" id="bar">
+  <a class="logo" href="#top" aria-label="Тук-Тук, наверх"><svg viewBox="0 0 20 28" aria-hidden="true"><rect x="1" y="1" width="18" height="26" rx="1.5"/><circle cx="14.5" cy="15" r="1.6"/></svg>Тук-Тук</a>
+  <nav class="nav" id="nav" aria-label="Разделы">
+    <a href="#catalog">Каталог</a><a href="#service">Сервис</a><a href="#contacts">Контакты</a>
+    <a class="nav-tel" href="tel:+70000000000">+7 (000) 000-00-00</a>
+  </nav>
+  <a class="btn btn-dark btn-sm call" href="tel:+70000000000">Позвонить</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-t">
+  <div class="hero-copy">
+    <p class="promo" id="promo" hidden></p>
+    <p class="hero-kicker">Окна, двери, балконы. Комфорт вашего дома.</p>
+    <h1 id="hero-t" class="hero-title"><span class="ln"><span>Дверь, которая</span></span><span class="ln"><span>открывается легко</span></span></h1>
+    <p class="hero-lead"><span id="total">66</span> <span id="total-w">моделей</span> входных и межкомнатных дверей, а также замки и фурнитура. Выберите модель, рассчитайте цену и оставьте заявку — по замеру и монтажу проконсультируем.</p>
+    <div class="hero-act">
+      <a class="btn btn-dark" href="#catalog">Открыть каталог</a>
+      <a class="btn btn-line" href="tel:+70000000000">Позвонить</a>
+    </div>
+  </div>
+  <div class="showroom" id="showroom" aria-label="Двери в шоуруме">
+    <button class="sd sd-1" type="button" data-id="granit" data-half="r" data-hinge="l"><span class="sd-void"></span><span class="sd-img"></span><i class="sd-box" aria-hidden="true"></i><i class="sd-hinges" aria-hidden="true"><b></b><b></b></i><span class="sd-cap"></span></button>
+    <button class="sd sd-2" type="button" data-id="termo4" data-half="l" data-hinge="r"><span class="sd-void"></span><span class="sd-img"></span><i class="sd-box" aria-hidden="true"></i><i class="sd-hinges" aria-hidden="true"><b></b><b></b></i><span class="sd-cap"></span></button>
+    <button class="sd sd-3" type="button" data-id="vektor" data-half="r" data-hinge="l"><span class="sd-void"></span><span class="sd-img"></span><i class="sd-box" aria-hidden="true"></i><i class="sd-hinges" aria-hidden="true"><b></b><b></b></i><span class="sd-cap"></span></button>
+    <i class="floorline" aria-hidden="true"></i>
+  </div>
+  <ul class="feats" aria-label="Что есть в магазине">
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="6" width="22" height="36" rx="1.5"/><circle cx="30" cy="25" r="1.6"/></svg><b>Входные двери</b><span id="f-entry"></span></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="1"/><rect x="17" y="11" width="14" height="11"/><rect x="17" y="26" width="14" height="11"/></svg><b>Межкомнатные двери</b><span id="f-int"></span></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="21" width="24" height="18" rx="3"/><path d="M17 21v-5a7 7 0 0 1 14 0v5"/><circle cx="24" cy="30" r="2"/></svg><b>Умные замки</b><span id="f-smart"></span></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 5v11c0 9-6 15-14 19C16 37 10 31 10 22V11z"/><path d="M18 24l5 5 8-9"/></svg><b>Надёжный монтаж</b><span>Замер, доставка и установка</span></li>
+  </ul>
+</section>
+
+<section class="service" id="service" aria-labelledby="svc-t">
+  <div class="sec-head rv">
+    <h2 id="svc-t">Привезём, поставим, закроем за вами</h2>
+    <p>Четыре шага от заявки до двери, которая закрывается мягко и без щелей.</p>
+  </div>
+  <ol class="steps">
+    <li class="rv" style="--d:0ms"><span class="num">1</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38l30-30M14 32l-4-4M20 26l-4-4M26 20l-4-4M32 14l-4-4"/></svg><b>Замер</b><span>Мастер уточнит размеры проёма и сторону открывания.</span></li>
+    <li class="rv" style="--d:80ms"><span class="num">2</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="16" width="26" height="18"/><path d="M30 22h8l6 6v6H30z"/><circle cx="14" cy="36" r="3"/><circle cx="36" cy="36" r="3"/></svg><b>Доставка</b><span>Привезём дверь к подъезду или на этаж.</span></li>
+    <li class="rv" style="--d:160ms"><span class="num">3</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38l16-16M30 10a8 8 0 0 0-8 10l-2 2 6 6 2-2a8 8 0 0 0 10-8l-5 5-4-4 5-5z"/></svg><b>Монтаж</b><span>Поставим коробку и полотно, отрегулируем петли и замок.</span></li>
+    <li class="rv" style="--d:240ms"><span class="num">4</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 5v11c0 9-6 15-14 19C16 37 10 31 10 22V11z"/><path d="M18 24l5 5 8-9"/></svg><b>Гарантия</b><span>Условия гарантии зависят от модели, их назовёт менеджер.</span></li>
+  </ol>
+</section>
+
+<section class="catalog" id="catalog" aria-labelledby="cat-t">
+  <div class="sec-head rv">
+    <h2 id="cat-t">Каталог дверей</h2>
+    <p>Входные с терморазрывом, зеркалом и электронным замком, межкомнатные в эмали и экошпоне.</p>
+  </div>
+  <div class="tools rv">
+    <div class="chips" id="chips" role="group" aria-label="Фильтр каталога"></div>
+    <div class="chips chips-sub" id="subchips" role="group" aria-label="Подкатегории" hidden></div>
+    <details class="fm" id="fm"><summary>Фильтры<span class="fm-n" id="fm-n" hidden></span></summary>
+      <div class="filters" id="filters" aria-label="Фильтры каталога">
+        <div class="flt flt-brand"><span class="flt-t" id="l-brand">Производитель</span><div class="chips chips-brand" id="brands" role="group" aria-labelledby="l-brand"></div></div>
+        <label class="field select flt-coll"><span class="sr">Коллекция или серия</span><select id="coll" aria-label="Коллекция или серия"><option value="">Все коллекции и серии</option></select></label>
+        <div class="flt flt-price" role="group" aria-label="Цена">
+          <label class="field price"><span class="sr">Цена от, ₽</span><input id="pmin" type="number" inputmode="numeric" min="0" step="100" placeholder="Цена от"></label>
+          <span class="dash" aria-hidden="true">—</span>
+          <label class="field price"><span class="sr">Цена до, ₽</span><input id="pmax" type="number" inputmode="numeric" min="0" step="100" placeholder="до, ₽"></label>
+        </div>
+        <button class="btn btn-line btn-sm" id="freset" type="button">Сбросить фильтры</button>
+      </div>
+    </details>
+    <div class="sp">
+      <label class="field search"><span class="sr">Поиск по названию</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="q" type="search" placeholder="Поиск по названию" autocomplete="off"></label>
+      <label class="field select"><span class="sr">Сортировка</span>
+        <select id="sort"><option value="def">По умолчанию</option><option value="asc">Сначала дешёвые</option><option value="desc">Сначала дорогие</option><option value="name">По названию А–Я</option></select></label>
+    </div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+</section>
+</main>
+
+<footer class="foot" id="contacts">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <span class="logo logo-inv" aria-hidden="true"><svg viewBox="0 0 20 28"><rect x="1" y="1" width="18" height="26" rx="1.5"/><circle cx="14.5" cy="15" r="1.6"/></svg>Тук-Тук</span>
+      <p>Окна, двери, балконы. Комфорт вашего дома.</p>
+      <button class="replay" id="replay" type="button">Войти через дверь ещё раз</button>
+    </div>
+    <dl class="cols">
+      <div><dt>Телефон</dt><dd><a href="tel:+70000000000">+7 (000) 000-00-00</a></dd></div>
+      <div><dt>Почта</dt><dd><a id="c-mail" href="mailto:orders@tuktuk.example">orders@tuktuk.example</a></dd></div>
+      <div><dt>Адрес</dt><dd id="c-addr">Адрес магазина</dd></div>
+      <div><dt>Часы работы</dt><dd id="c-hours">Ежедневно, 9:00–20:00</dd></div>
+    </dl>
+  </div>
+  <div class="big" aria-hidden="true">Тук-Тук</div>
+</footer>
+</div>
+
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="d-name" tabindex="-1">
+  <div class="dhead"><span class="logo" aria-hidden="true"><svg viewBox="0 0 20 28"><rect x="1" y="1" width="18" height="26" rx="1.5"/><circle cx="14.5" cy="15" r="1.6"/></svg>Тук-Тук</span><button class="btn btn-line btn-sm close" id="close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>В каталог</button></div>
+  <div class="dmain">
+    <div class="dpic"><img id="d-img" alt=""></div>
+    <div class="dinfo">
+      <p class="ser" id="d-ser"></p>
+      <h2 id="d-name"></h2>
+      <p class="dmeta" id="d-meta"></p>
+      <p class="note" id="d-note"></p>
+      <form class="buy" id="buy" novalidate>
+        <h3 id="buy-h">Купить эту дверь</h3>
+        <div class="fld" id="f-var" hidden><span id="l-var">Электронный замок</span><div class="opts" id="o-var" role="radiogroup" aria-labelledby="l-var"></div></div>
+        <div class="fld" id="f-size"><span id="l-size">Размер</span><div class="opts" id="o-size" role="radiogroup" aria-labelledby="l-size"></div></div>
+        <div class="fld" id="f-side"><span id="l-side">Открывание</span><div class="opts" id="o-side" role="radiogroup" aria-labelledby="l-side"></div></div>
+        <div class="fld ext" id="o-ext"></div>
+        <div class="fld ext accs" id="o-accs" hidden><span id="l-accs">Комплектующие</span><div id="o-accs-list" role="group" aria-labelledby="l-accs"></div></div>
+        <div class="fld"><span id="l-qty">Количество</span>
+          <div class="qty" role="group" aria-labelledby="l-qty"><button type="button" id="qm" aria-label="Меньше">−</button><output id="qv" aria-live="polite">1</output><button type="button" id="qp" aria-label="Больше">+</button></div></div>
+        <ul class="brk" id="t-brk" aria-live="polite"></ul>
+        <div class="total"><small id="t-note"></small><b id="t-sum"></b></div>
+        <p class="cons-note" id="cons-note">Замер и монтаж — <a href="tel:+70000000000">консультация по телефону</a>: подскажем, что нужно именно вам.</p>
+        <div class="form">
+          <input id="f-name" name="name" placeholder="Ваше имя" autocomplete="name" aria-label="Ваше имя">
+          <input id="f-tel" name="tel" type="tel" placeholder="Телефон" autocomplete="tel" aria-label="Телефон" required>
+          <textarea id="f-comment" name="comment" class="full" rows="2" maxlength="1000" placeholder="Комментарий (необязательно)" aria-label="Комментарий"></textarea>
+          <div class="hp" aria-hidden="true"><label>Не заполняйте это поле<input id="f-web" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-dark" id="f-send" type="submit">Оформить заявку</button>
+        </div>
+        <p class="fine" id="fine">Менеджер перезвонит, уточнит размеры и подтвердит наличие.</p>
+      </form>
+    </div>
+  </div>
+  <section class="specs"><h3>Характеристики</h3><dl id="d-specs"></dl></section>
+  <section class="sim"><h3 id="sim-h">Ещё из этой серии</h3><div class="grid" id="d-sim"></div></section>
+  <div class="buybar" id="buybar" aria-hidden="true"><div class="bb-t"><small>Итого</small><b id="bb-sum"></b></div><button class="btn btn-dark" id="bb-go" type="button" tabindex="-1">Оставить заявку</button></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/catalog.js"></script>
+</body>
+</html>
